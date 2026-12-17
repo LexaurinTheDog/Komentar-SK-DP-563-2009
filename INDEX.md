@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 563/2009 Z. z., o správe daní (daňový poriadok)
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Komentár k zákonu č. 563/2009 Z. z., o správe daní (daňový poriadok)
 - [01-prva-cast-prva-druha-hlava.md](01-prva-cast-prva-druha-hlava.md) — Prvá časť, Prvá a Druhá hlava — Základné ustanovenia, Podania (§ 1 – § 18)
 - [02-prva-cast-tretia-stvrta-piata-hlava.md](02-prva-cast-tretia-stvrta-piata-hlava.md) — Prvá časť, Tretia, Štvrtá a Piata hlava — Úkony zabezpečujúce priebeh a účel správy daní, Lehoty, Doručovanie písomností (§ 19 – § 35)

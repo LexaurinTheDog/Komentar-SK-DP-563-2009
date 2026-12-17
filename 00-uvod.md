@@ -1,10 +1,12 @@
 # Komentár k zákonu č. 563/2009 Z. z., o správe daní (daňový poriadok)
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma kapitoly:** Tento komentár vykladá **Daňový poriadok (DP)** — procesný kódex slovenského daňového práva, ktorý upravuje správu daní, práva a povinnosti daňových subjektov a ďalších osôb zúčastnených na správe daní. Zákon nadobudol účinnosť 1. januára 2012 a nahradil dovtedajší zákon č. 511/1992 Zb. o správe daní a poplatkov. Zákon má sedem častí: **Základné a všeobecné ustanovenia** (§ 1 – § 35 — základné zásady, podania, úkony zabezpečujúce priebeh a účel správy daní, lehoty, doručovanie), **Činnosti správcu dane** (§ 36 – § 54 — príprava daňového konania, registrácia, daňová kontrola), **Platenie dane** (§ 55 – § 57), **Daňové konanie** (§ 58 – § 153 — všeobecné ustanovenia, osobitné daňové konania, daňové preplatky a nedoplatky, daňové exekučné konanie), **Zodpovednosť za porušenie povinností** (§ 154 – § 157b), **Osobitné ustanovenia pre konkurz, reštrukturalizáciu a oddlženie** (§ 158 – § 159) a **Spoločné, splnomocňovacie, prechodné a záverečné ustanovenia** (§ 160 – § 167).
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 9. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia; judikatúra a kazuistika budú doplnené neskôr, rovnako ako u sesterských komentárov [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015), [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001), [Komentar-SK-CSP-160-2015](https://github.com/LexaurinTheDog/Komentar-SK-CSP-160-2015) a [Komentar-SK-TP-301-2005](https://github.com/LexaurinTheDog/Komentar-SK-TP-301-2005).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **1. 9. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia.
 
 ## Základné údaje
 

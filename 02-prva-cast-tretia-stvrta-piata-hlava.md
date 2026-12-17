@@ -117,6 +117,11 @@ Odsek 2 dopĺňa právo na nazretie o právo na vyhotovenie a vydanie kópií, p
 >
 > *(6) Na účely dokazovania môže správca dane úkony, ktorými sú najmä ústne pojednávanie, výsluch svedkov, výsluch znalcov a oboznamovanie sa s dôkazmi, vykonávať aj spoločne.*
 
+**Judikatúra (z miestnych zdrojov) — § 24**
+
+- <a name="jud-sk-172869"></a>*NS SR* [1Sžfk/1/2018](https://www.nsud.sk/data/att/6ff/521587.90595e.pdf#page=8) — 2019-08-20, PDF, s. 8 · [karta rozhodnutia](judikatura/NS-SR-1Sžfk-1-2018.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2009/563/20190701.html#paragraf-24) sa líši od znenia v komentári.
+  > „Dodržanie zákonom stanoveného postupu t.j. informovanie daňového subjektu o výsluchu svedka, je aj s poukazom na § 24 ods. 4 daňového poriadku predpokladom využitia tohto dôkazného prostriedku pri následnom hodnotení dôkazov a formulovaní záverov správcu dane, týkajúcich sa skutkového stavu veci.“
+
 **Výklad:**
 
 Toto ustanovenie je jadrom dôkazného systému daňového poriadku a stavia na rozdelení dôkazného bremena. Podľa odseku 1 nesie primárne dôkazné bremeno daňový subjekt — musí preukázať skutočnosti rozhodné pre správne určenie dane, ktoré je povinný uvádzať vo svojich podaniach, skutočnosti, na ktoré ho správca dane vyzval, a tiež vierohodnosť a úplnosť vlastných evidencií. Ide o logický dôsledok toho, že daňový subjekt má najbližší prístup k informáciám o vlastnej ekonomickej činnosti.
