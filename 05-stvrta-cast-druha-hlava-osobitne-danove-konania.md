@@ -215,6 +215,11 @@ Charakteristickými znakmi tohto všeobecného režimu sú: rozhodovanie o námi
 >
 > *(10) Ak v priebehu odvolacieho konania uplynie lehota na vyrubenie dane, prvostupňový orgán alebo odvolací orgán podľa § 74 ods. 1 odvolacie konanie zastaví a napadnuté rozhodnutie zruší.*
 
+**Judikatúra (z miestnych zdrojov) — § 72**
+
+- <a name="jud-sk-155409"></a>*NS SR* [5Sžf/88/2014](https://www.nsud.sk/data/att/971/654960.995a0d.pdf#page=5) — 2016-09-13, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-5Sžf-88-2014.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2009/563/20160701.html#paragraf-72) sa líši od znenia v komentári.
+  > „Z ustanovenia § 72 ods. 2 daňového poriadku vyplýva, že odvolanie je možné podať aj písomne.“
+
 **Výklad:**
 
 Odvolanie je základným riadnym opravným prostriedkom proti rozhodnutiam vydaným v daňovom konaní a jeho úprava vychádza z modelu plnej dvojinštančnosti — je prípustné voči akémukoľvek rozhodnutiu, pokiaľ zákon výslovne neustanoví inak (mnohé ustanovenia tejto i predchádzajúcich hláv, ako sme videli pri § 67 a § 70, odvolanie výslovne vylučujú), a rovnako je vylúčené, ak sa ho účastník platne vzdal. Odvolanie sa vždy podáva u prvostupňového orgánu, ktorý rozhodnutie vydal (tzv. devolutívny účinok s odkladom — orgán sám môže autoremedúrou vyhovieť, inak vec postúpi vyššiemu orgánu, ako upravuje nasledujúci § 73), v štandardnej tridsaťdňovej lehote, ktorú možno do jej uplynutia využiť aj na zmenu či doplnenie odvolania.
