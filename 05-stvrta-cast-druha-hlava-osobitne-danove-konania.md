@@ -220,6 +220,8 @@ Charakteristickými znakmi tohto všeobecného režimu sú: rozhodovanie o námi
 - <a name="jud-sk-155409"></a>*NS SR* [5Sžf/88/2014](https://www.nsud.sk/data/att/971/654960.995a0d.pdf#page=5) — 2016-09-13, PDF, s. 5 · [karta rozhodnutia](judikatura/NS-SR-5Sžf-88-2014.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2009/563/20160701.html#paragraf-72) sa líši od znenia v komentári.
   > „Z ustanovenia § 72 ods. 2 daňového poriadku vyplýva, že odvolanie je možné podať aj písomne.“
 
+  **Listinné odvolanie podané v januári 2014.** Najvyšší súd vychádzal z včasného listinného odvolania, ktoré daňový subjekt následne doplnil elektronicky so zaručeným elektronickým podpisom. Pri posúdení osobitnej úpravy v § 72 ods. 2 prihliadol aj na poučenie v prvostupňovom rozhodnutí. Správca dane podľa súdu pochybil, keď pôvodné odvolanie považoval za nedoručené a po doplnení za oneskorené. Výklad sa vzťahuje na vtedajšiu úpravu doručovania. [Body 23–25, s. 5](https://www.nsud.sk/data/att/971/654960.995a0d.pdf#page=5)
+
 **Výklad:**
 
 Odvolanie je základným riadnym opravným prostriedkom proti rozhodnutiam vydaným v daňovom konaní a jeho úprava vychádza z modelu plnej dvojinštančnosti — je prípustné voči akémukoľvek rozhodnutiu, pokiaľ zákon výslovne neustanoví inak (mnohé ustanovenia tejto i predchádzajúcich hláv, ako sme videli pri § 67 a § 70, odvolanie výslovne vylučujú), a rovnako je vylúčené, ak sa ho účastník platne vzdal. Odvolanie sa vždy podáva u prvostupňového orgánu, ktorý rozhodnutie vydal (tzv. devolutívny účinok s odkladom — orgán sám môže autoremedúrou vyhovieť, inak vec postúpi vyššiemu orgánu, ako upravuje nasledujúci § 73), v štandardnej tridsaťdňovej lehote, ktorú možno do jej uplynutia využiť aj na zmenu či doplnenie odvolania.
@@ -229,6 +231,18 @@ Formálne náležitosti odvolania podľa odseku 4 dopĺňajú všeobecné nále�
 Späťvzatie odvolania má definitívny účinok prekážky opakovaného odvolania v tej istej veci (odsek 6) a súčasne spôsobuje zastavenie odvolacieho konania a nadobudnutie právoplatnosti pôvodného rozhodnutia — subjekt teda stráca možnosť „vyskúšať" odvolanie a v prípade nespokojnosti ho vziať späť s úmyslom podať neskôr nové, prípadne kvalitnejšie odôvodnené odvolanie. Úkony vykonané prvostupňovým orgánom medzičasom (napríklad doplnenie dokazovania) však zostávajú použiteľné aj v ďalšom konaní, čím sa nemarí procesná hospodárnosť.
 
 Odklad vykonateľnosti napadnutého rozhodnutia (odkladný účinok) je pravidlom, nie výnimkou (odsek 7), čo je typické pre správne konanie chrániace účastníka pred nezvratnými dôsledkami skôr, než je rozhodnutie preskúmané. Odsek 8 vymedzuje formálne dôvody neprípustnosti (oneskorenosť, neoprávnená osoba, smerovanie len proti odôvodneniu bez dosahu na výrok), pri ktorých vecné preskúmanie odvolania vôbec nenastupuje. Osobitne významný je odsek 9, ktorý v odvolaniach proti vyrubeniu rozdielu dane (typicky po daňovej kontrole) obmedzuje predmet odvolacieho prieskumu len na samotný vyrubený rozdiel — pôvodne priznaná či vyrubená (nenapadnutá) časť dane teda odvolacím konaním prelomená byť nemôže. Odsek 10 napokon rieši kolíziu odvolacieho konania s prekluzívnou lehotou na vyrubenie dane podľa § 69 — ak lehota uplynie skôr, než sa o odvolaní právoplatne rozhodne, konanie sa povinne zastaví a napadnuté rozhodnutie sa zruší, keďže ďalšie pokračovanie by smerovalo k vyrubeniu dane, na ktoré už zaniklo právo.
+
+**Obsah odvolania proti pokute.** Krajský súd v podpísanom podaní identifikoval napadnuté rozhodnutie, návrh aj dôvody odvolania. Výslovne rozobral náležitosti podľa vtedajšieho odseku 4 písm. a) až c) a e). V tejto veci nepovažoval chýbajúce dôkazy o dôvodnosti odvolania za prekážku jeho prerokovania.
+
+*Krajský súd v Nitre, rozsudok zo dňa 25. 3. 2015, [11S/132/2014](https://obcan.justice.sk/content/public/item/41393f71-9179-4d17-95ce-64e61ab7887e), ECLI:SK:KSNR:2015:4014200674.1.*
+
+**Prerokovateľnosť a preukázanie dôvodnosti.** V časti V rozsudku Najvyšší súd posudzoval náležitosti odvolania podľa § 13 v spojení s vtedajším § 72 ods. 4. V konkrétnom podaní ich považoval za splnené. Chýbajúce dôkazy o dôvodnosti odvolania preto podľa súdu neoprávňovali správcu dane považovať ho za nepodané.
+
+*Najvyšší súd SR, rozsudok zo dňa 2. 2. 2016, [4Sžf/42/2015](https://obcan.justice.sk/content/public/item/829b5eca-5786-4b86-b2a1-b5c6090bec71), ECLI:SK:NSSR:2016:4014200674.1.*
+
+**Návrh vyplývajúci z obsahu.** Odvolateľ napadol skutkové aj právne závery a podľa súdu tým prejavil vôľu dosiahnuť uznanie odpočítania dane v plnom rozsahu. Súd v tom rozpoznal aj návrh na zrušenie rozhodnutia podľa odseku 4 písm. e). Upozornil na riziko faktického predlžovania odvolacej lehoty vyčkávaním na výzvu (body 16 a 17).
+
+*Najvyšší správny súd SR, rozsudok zo dňa 30. 6. 2022, [5Sfk/38/2021](https://obcan.justice.sk/content/public/item/11ed3169-09fe-4f3b-bde9-86267bc47f52), ECLI:SK:NSSSR:2022:8020200746.1.*
 
 ### § 73 — Postup prvostupňového orgánu
 
@@ -254,6 +268,14 @@ Ustanovenie upravuje procesný postup toho orgánu, ktorého rozhodnutie bolo na
 Ak prvostupňový orgán autoremedúrou nepostupuje, jeho povinnosťou je vec do 30 dní postúpiť odvolaciemu orgánu spolu s kompletným spisom, prípadnými výsledkami doplneného konania (ktoré si prvostupňový orgán môže pred postúpením sám doplniť, napríklad vyžiadaním doplneného odvolania) a predkladacou správou, ktorej obsahové náležitosti vymedzuje odsek 3 — ide o interný, ale zákonom formalizovaný dokument slúžiaci odvolaciemu orgánu ako podklad na rozhodnutie, obsahujúci zhrnutie, stanovisko k jednotlivým dôvodom odvolania a návrh výroku.
 
 Prvostupňový orgán má aj právomoc odvolanie sám zamietnuť, avšak výlučne z formálnych, nie vecných dôvodov — neprípustnosti podľa § 72 ods. 8 alebo smerovania proti rozhodnutiu, proti ktorému odvolanie zákon nepripúšťa (odsek 4); o vecnej dôvodnosti odvolania teda prvostupňový orgán rozhodovať nemôže, iba ak by šlo o plné vyhovenie podľa odseku 1. Odsek 6 rieši osobitnú situáciu viacúčastníckych vecí (typicky pri spoločnej dani viacerých subjektov), kde sa neodvolávajúci sa spoludlžníci alebo iné dotknuté subjekty musia vyrozumieť a vyzvať na vyjadrenie, pretože výsledok odvolacieho konania — zmena daňovej povinnosti — sa uplatní voči všetkým, nielen voči tomu, kto sa skutočne odvolal; ide o prejav zásady rovnosti a právnej istoty medzi subjektmi v tej istej hmotnoprávnej pozícii.
+
+**Postup po zrušení oznámenia.** Krajský súd uložil správcovi dane postupovať podľa odsekov 1 a 2. Ak odvolaniu sám nevyhovie, má ho postúpiť odvolaciemu orgánu s výsledkami doplneného konania, úplným spisom a predkladacou správou a upovedomiť o tom daňový subjekt.
+
+*Krajský súd v Nitre, rozsudok zo dňa 25. 3. 2015, [11S/132/2014](https://obcan.justice.sk/content/public/item/41393f71-9179-4d17-95ce-64e61ab7887e), ECLI:SK:KSNR:2015:4014200674.1.*
+
+**Predloženie veci po súdnom prieskume.** Najvyšší súd v časti V vysvetlil, že nesprávne posúdenie obsahu odvolania pripravilo daňový subjekt o jeho preskúmanie odvolacím orgánom. Po potvrdení rozsudku krajského súdu mal správca dane v novom konaní predložiť vec na rozhodnutie druhostupňovému orgánu.
+
+*Najvyšší súd SR, rozsudok zo dňa 2. 2. 2016, [4Sžf/42/2015](https://obcan.justice.sk/content/public/item/829b5eca-5786-4b86-b2a1-b5c6090bec71), ECLI:SK:NSSR:2016:4014200674.1.*
 
 ### § 74 — Postup odvolacieho orgánu
 
@@ -287,6 +309,10 @@ Rozsah prieskumnej právomoci odvolacieho orgánu je široký a nie je viazaný 
 Ak odvolací orgán sám vykonáva dokazovanie, musí pred rozhodnutím umožniť účastníkovi oboznámiť sa s jeho výsledkami (odsek 3) — ide o priamy prejav práva na vyjadrenie sa ku všetkým podkladom rozhodnutia, ktoré by inak dokazovaním na odvolacom stupni bez možnosti reakcie účastníka mohlo byť poprené. Meritórnymi výsledkami odvolacieho konania sú potvrdenie, zmena alebo zrušenie s vrátením veci na ďalšie konanie (odsek 4); pri zrušení s vrátením je správca dane (alebo iný orgán, ktorého rozhodnutie bolo zrušené) viazaný právnym názorom odvolacieho orgánu — klasický kasačný záväzný právny názor známy aj zo správneho súdnictva.
 
 Osobitný, zúžený štandard prieskumu platí pri odvolaní proti rozhodnutiu o dani určenej podľa pomôcok (odsek 5) — odvolací orgán tu neskúma vecnú správnosť výšky dane určenej pomôckami (čo z povahy tohto inštitútu ani nie je celkom možné), ale iba dodržanie zákonných podmienok pre použitie tohto mimoriadneho spôsobu určenia dane podľa § 48; ak boli podmienky dodržané, odvolaniu sa nevyhovie bez ohľadu na to, či subjekt namieta konkrétnu výšku. Rozhodnutie o odvolaní nemusí obsahovať odôvodnenie len v prípade úplného vyhovenia (odsek 6) — logicky, keďže niet čo odôvodňovať voči subjektu, ktorého požiadavke sa v celom rozsahu vyhovelo. Rozhodnutie odvolacieho orgánu je konečné v rámci riadneho opravného systému (odsek 7) a rovnaké formálne dôvody zamietnutia (neprípustnosť, resp. smerovanie proti nenapadnuteľnému rozhodnutiu) platia analogicky k § 73 ods. 4 aj na úrovni odvolacieho orgánu (odseky 8 a 9).
+
+**Okolnosti mimo odvolacích dôvodov.** Najvyšší správny súd poukázal na odsek 2. Ak by vyšli najavo aj neuplatnené skutkové alebo právne okolnosti s podstatným vplyvom na výrok, odvolací orgán by ich podľa súdu nemohol opomenúť. Súd túto úvahu vyslovil podmienene (bod 17).
+
+*Najvyšší správny súd SR, rozsudok zo dňa 30. 6. 2022, [5Sfk/38/2021](https://obcan.justice.sk/content/public/item/11ed3169-09fe-4f3b-bde9-86267bc47f52), ECLI:SK:NSSSR:2022:8020200746.1.*
 
 ### § 75 — Obnova konania
 

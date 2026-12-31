@@ -22,9 +22,7 @@
 >
 > *(6) Príslušný orgán z vlastného podnetu alebo na návrh osôb uvedených v odseku 4 opraví v zápisnici chyby v pravopise a iné zrejmé nesprávnosti. O oprave chýb a iných zrejmých nesprávností sa rozhodnutie nevydáva.*
 >
-> *(7) O oznámeniach, poznámkach, obsahoch telefonických hovorov, odkazoch na iné spisové materiály, výpisoch z vlastných alebo cudzích záznamov a o ďalších skutočnostiach vzťahujúcich sa na vec a zistených príslušným orgánom vyhotoví tento orgán úradný záznam. Úradný záznam podpíše zamestnanec príslušného orgánu, ktorý ho vyhotovil. Ak sa úradný záznam vyhotovuje v elektronickej podobe, neobsahuje vlastnoručný podpis, ale autorizuje sa podľa osobitného predpisu.<sup>20aa)</sup>*
->
-> *(8) V úradnom zázname odkáže na zdroj informácie uvedenej v zázname. Na ďalšie náležitosti úradného záznamu sa vzťahujú primerane odseky 1 až 6.*
+> *(7) O oznámeniach, poznámkach, obsahoch telefonických hovorov, odkazoch na iné spisové materiály, výpisoch z vlastných alebo cudzích záznamov a o ďalších skutočnostiach vzťahujúcich sa na vec a zistených príslušným orgánom vyhotoví tento orgán úradný záznam. Úradný záznam podpíše zamestnanec príslušného orgánu, ktorý ho vyhotovil. Ak sa úradný záznam vyhotovuje v elektronickej podobe, neobsahuje vlastnoručný podpis, ale autorizuje sa podľa osobitného predpisu.<sup>20aa)</sup> V úradnom zázname odkáže na zdroj informácie uvedenej v zázname. Na ďalšie náležitosti úradného záznamu sa vzťahujú primerane odseky 1 až 6.*
 
 **Výklad:**
 
@@ -34,7 +32,7 @@ Dôležitým prvkom je povinnosť podpisu zápisnice všetkými zúčastnenými 
 
 Úradný záznam slúži na zachytenie skutočností, ktoré nemajú povahu úkonu za účasti viacerých osôb (telefonáty, poznámky, odkazy na iné spisy) — ide teda o interný dokumentačný nástroj správcu dane. Pri elektronickej podobe úradného záznamu zákon nahrádza vlastnoručný podpis autorizáciou podľa osobitného predpisu.
 
-Zdrojový text obsahuje na rozhraní odsekov 7 a 8 extrakčnú anomáliu — poznámka pod čiarou 20aa) je v zdroji umiestnená priamo pred vetou o odkaze na zdroj informácie, čo naznačuje, že ide o samostatný odsek (8) nadväzujúci na odsek 7; obsahovo ide o povinnosť uviesť v úradnom zázname odkaz na zdroj zaznamenanej informácie a o primerané použitie predchádzajúcich odsekov aj naň.
+Podľa odseku 7 sa v úradnom zázname uvedie aj odkaz na zdroj zaznamenanej informácie. Na ďalšie náležitosti záznamu sa primerane použijú odseky 1 až 6.
 
 ### § 20 — Predvolanie a predvedenie
 
@@ -122,6 +120,8 @@ Odsek 2 dopĺňa právo na nazretie o právo na vyhotovenie a vydanie kópií, p
 - <a name="jud-sk-172869"></a>*NS SR* [1Sžfk/1/2018](https://www.nsud.sk/data/att/6ff/521587.90595e.pdf#page=8) — 2019-08-20, PDF, s. 8 · [karta rozhodnutia](judikatura/NS-SR-1Sžfk-1-2018.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2009/563/20190701.html#paragraf-24) sa líši od znenia v komentári.
   > „Dodržanie zákonom stanoveného postupu t.j. informovanie daňového subjektu o výsluchu svedka, je aj s poukazom na § 24 ods. 4 daňového poriadku predpokladom využitia tohto dôkazného prostriedku pri následnom hodnotení dôkazov a formulovaní záverov správcu dane, týkajúcich sa skutkového stavu veci.“
 
+  **Výsluch svedka a použiteľnosť dôkazu.** V bode 29 kasačný súd cituje rozsudok 8Sžfk/8/2018 z 11. júla 2019 o vzťahu § 24 ods. 4 k § 25 ods. 4 daňového poriadku. Vo vlastnom posúdení zdôraznil, že správca dane včas neupovedomil kontrolovaný subjekt ani jeho zástupcu o výsluchu a znemožnil mu byť prítomný a klásť otázky. Vadu spojil so zákonnosťou daňového rozhodnutia, ktoré zrušil. [Body 29 a 34–38, s. 7–9](https://www.nsud.sk/data/att/6ff/521587.90595e.pdf#page=7)
+
 **Výklad:**
 
 Toto ustanovenie je jadrom dôkazného systému daňového poriadku a stavia na rozdelení dôkazného bremena. Podľa odseku 1 nesie primárne dôkazné bremeno daňový subjekt — musí preukázať skutočnosti rozhodné pre správne určenie dane, ktoré je povinný uvádzať vo svojich podaniach, skutočnosti, na ktoré ho správca dane vyzval, a tiež vierohodnosť a úplnosť vlastných evidencií. Ide o logický dôsledok toho, že daňový subjekt má najbližší prístup k informáciám o vlastnej ekonomickej činnosti.
@@ -131,6 +131,10 @@ Odsek 2 a 3 naopak vymedzujú úlohu správcu dane — vedie dokazovanie z úrad
 Odsek 4 stanovuje široké, demonštratívne vymedzenie prípustných dôkazných prostriedkov s jedinou všeobecnou limitáciou — dôkaz nesmie byť získaný v rozpore so všeobecne záväznými právnymi predpismi. Medzi typické dôkazy zákon uvádza podania, svedecké výpovede, znalecké posudky, verejné listiny a rôzne protokoly z kontrolnej činnosti správcu dane.
 
 Osobitné pravidlo obsahuje odsek 5 — doklad vystavený na neexistujúcu osobu (typický znak fiktívnych obchodov alebo daňových podvodov) sa v daňovej kontrole ani v daňovom konaní neberie do úvahy, čím zákon priamo reaguje na bežnú prax zneužívania fiktívnych dodávateľov. Odsek 6 napokon umožňuje spájať jednotlivé dokazovacie úkony (ústne pojednávanie, výsluch svedkov a znalcov, oboznamovanie sa s dôkazmi) do jedného spoločného úkonu, čo zvyšuje procesnú efektivitu.
+
+**Čo bolo predmetom dokazovania pri odpočte.** Žalobca sa dovolával riadneho vedenia dokladov a ďalšieho predaja tovaru. Najvyšší súd odlíšil otázku existencie tovaru od otázky, či sa uskutočnil zdaniteľný obchod s náležitosťami uvedenými na prijatej faktúre. Práve na druhú otázku tvrdenie o ďalšom predaji nedávalo odpoveď.
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/91/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=150130), ECLI:SK:NSSR:2017:6014200874.1.*
 
 ### § 25 — Svedok
 

@@ -268,6 +268,10 @@ Použitie daňového tajomstva je prípustné len na plnenie úloh podľa daňov
 
 Odsek 5 taxatívne vymenúva okolnosti vylučujúce protiprávnosť — kedy poskytnutie alebo zverejnenie informácie porušením tajomstva nie je. Patrí sem použitie tajomstva medzi orgánmi štátnej správy v oblasti daní, poplatkov a colníctva a obcami ako správcami dane, zverejnenie právoplatne rozhodnutého (nezahladeného) daňového trestného činu, zverejnenie porušenia povinnosti prezidentom finančnej správy alebo ním povereným subjektom, poskytnutie tajomstva IT dodávateľovi finančnej správy vybranému vo verejnom obstarávaní na účely prevádzky informačných systémov, a napokon poskytnutie so súhlasom dotknutého daňového subjektu (písomným alebo ústnym do zápisnice). Odsek 6 ukladá povinnosť zaznamenať každé oznámenie alebo sprístupnenie daňového tajomstva do spisu daňového subjektu, s výnimkou automatizovaného sprístupnenia cez informačný systém finančnej správy — ide o mechanizmus spätnej kontrolovateľnosti a auditovateľnosti nakladania s citlivými údajmi.
 
+**Príjemca daňových informácií v trestnom konaní.** Pri námietke porušenia daňového tajomstva najvyšší súd rozlíšil obsah informácie, oprávnenie príjemcu a oprávnenie osoby, ktorá informáciu sprístupňuje. Poukázal na zákonné prípady sprístupnenia súdu na účely súdneho konania a orgánom činným v trestnom konaní. Krajskému súdu uložil, aby sa týmito okolnosťami po vrátení veci zaoberal. Samotné porušenie tým nevyslovil.
+
+*NS SR, uznesenie zo dňa 2. 8. 2013, [6To/2/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=174480), ECLI:SK:NSSR:2013:9013899434.1.*
+
 ### § 12 — Náklady správy daní
 
 > **§ 12**
@@ -333,6 +337,22 @@ Podanie je základným procesným úkonom, ktorým daňový subjekt alebo iná o
 Podanie sa podáva vecne príslušnému orgánu, pri obci ako správcovi dane sa navyše vyžaduje aj miestna príslušnosť (odsek 4). Ťažiskom ustanovenia je rozsiahla úprava elektronického podávania (odseky 5 až 7) — elektronické podanie musí byť autorizované kvalifikovaným elektronickým podpisom alebo iným uznaným spôsobom autorizácie; podania s predpísanou štruktúrovanou formou možno podať výlučne cez špecializovaný portál finančného riaditeľstva (najmä portál finančnej správy). Fyzické osoby, ktoré nepoužívajú autorizované elektronické prostriedky, môžu s finančnou správou uzavrieť osobitnú dohodu o elektronickom doručovaní na základe tlačiva zverejneného finančným riaditeľstvom.
 
 Dôležitou procesnou poistkou je odsek 6 — elektronické podanie, ktoré nebolo podané autorizovaným spôsobom podľa odseku 5, musí byť do piatich pracovných dní doplnené aj v listinnej podobe alebo autorizovanou elektronickou formou, inak sa fikciou považuje za nedoručené; toto pravidlo chráni integritu a preukázateľnosť elektronickej komunikácie so správcom dane. Odseky 8 a 9 upravujú mechanizmus odstraňovania nedostatkov podania — ak podanie nie je spôsobilé na prerokovanie, správca dane vyzve na odstránenie nedostatkov s poučením o následkoch; ak subjekt nedostatky v stanovenej lehote odstráni, podanie sa fikciou považuje za bezchybné podané už v deň pôvodného podania (spätná účinnosť), čo chráni subjekt pred stratou lehôt viazaných na dátum podania. Naopak, pri nevyhovení výzve v plnom rozsahu sa podanie fikciou považuje za nepodané, o čom správca dane subjekt upovedomí. Odsek 10 rozširuje tento mechanizmus primerane aj na osoby s povinnou elektronickou komunikáciou podľa § 14 ods. 1, ktoré nedodržali predpísaný elektronický spôsob podania.
+
+**Účinky oznámenia podľa odseku 9.** Súd v bodoch 20 a 21 vychádzal z toho, že oznámením správca dane dal najavo, že odvolanie považuje za nepodané a nebude sa ním zaoberať. Preto ho považoval za spôsobilý predmet súdneho prieskumu. Pri zamietnutí zásahovej žaloby nerozhodol o dôvodnosti samotného odvolania.
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
+
+**Nezodpovedaná výzva pri prerokovateľnom odvolaní.** Hoci v spise chýbala písomná reakcia na výzvu, krajský súd najprv skúmal pôvodné odvolanie. Zistil, že bolo spôsobilé na prerokovanie, takže chýbal dôvod na postup podľa odseku 8. Oznámenie podľa odseku 9 zrušil a vec vrátil správcovi dane.
+
+*Krajský súd v Nitre, rozsudok zo dňa 25. 3. 2015, [11S/132/2014](https://obcan.justice.sk/content/public/item/41393f71-9179-4d17-95ce-64e61ab7887e), ECLI:SK:KSNR:2015:4014200674.1.*
+
+**Prieskum oznámenia a hranice výzvy.** Najvyšší súd potvrdil zrušenie oznámenia, ktorým správca dane považoval odvolanie za nepodané. Pripustil prieskum aj pri chýbajúcich formálnych náležitostiach rozhodnutia. Samotné prvostupňové rozhodnutie o pokute zostalo mimo tohto prieskumu. Pri prerokovateľnom odvolaní podľa súdu nebol dôvod na výzvu podľa odseku 8.
+
+*Najvyšší súd SR, rozsudok zo dňa 2. 2. 2016, [4Sžf/42/2015](https://obcan.justice.sk/content/public/item/829b5eca-5786-4b86-b2a1-b5c6090bec71), ECLI:SK:NSSR:2016:4014200674.1.*
+
+**Kedy chýbajúce dôkazy nevyžadujú výzvu.** Z obsahu odvolania bolo zrejmé, čo daňový subjekt žiadal. Pri takto prerokovateľnom odvolaní neoznačenie dôkazov oslabovalo možnosť preukázať skutkové tvrdenia, samo osebe však nezakladalo povinnosť vyzvať na doplnenie podľa odseku 8 (bod 16 rozsudku, prevzatý bod 24).
+
+*Najvyšší správny súd SR, rozsudok zo dňa 30. 6. 2022, [5Sfk/38/2021](https://obcan.justice.sk/content/public/item/11ed3169-09fe-4f3b-bde9-86267bc47f52), ECLI:SK:NSSSR:2022:8020200746.1.*
 
 ### § 14 — Povinnosť elektronickej komunikácie
 

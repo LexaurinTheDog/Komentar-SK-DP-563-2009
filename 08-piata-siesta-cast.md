@@ -201,6 +201,10 @@ Odseky 3 až 5 obsahujú modifikácie pre osobitné situácie: zánik nedoplatku
 
 Odsek 7 zavádza ex offo úpravu úroku pri zmene vyrubenej dane novým právoplatným rozhodnutím, odsek 8 stanovuje päťročnú prekluzívnu lehotu (s doplnkovou jednoročnou lehotou po úhrade dlžnej sumy, ktorá pôsobí ako dodatočná, no nie samostatná lehota). Odsek 9 predstavuje osobitnú konštrukciu úroku z omeškania pri cezhraničnom vymáhaní pohľadávok iných členských štátov EÚ — sadzba sa viaže na deň doručenia žiadosti o vymáhanie, plynutie úroku začína dňom doručenia tejto žiadosti (nie splatnosťou podľa slovenského práva) a východiskový okamih štvorročnej lehoty sa odvíja od splatnosti pohľadávky podľa práva dožadujúceho členského štátu.
 
+**Vyčíslenie úroku pred vydaním rozhodnutia.** Veľký senát vychádzal zo zákonného vzniku pohľadávky. Pri známej sume dane, splatnosti a počte dní omeškania ju bolo možné vyčísliť ku konkrétnemu dňu. V bodoch 37 a 44 poukázal aj na možnosť priebežného vyrubenia a na časové obmedzenie úročenia pri začatí reštrukturalizačného konania.
+
+*NS SR, rozsudok zo dňa 27. 1. 2021, [1Vs/3/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124540), ECLI:SK:NSSR:2021:2018200037.1.*
+
 ### § 157 — Úľava zo sankcie alebo odpustenie sankcie
 
 > **§ 157**
@@ -324,6 +328,14 @@ Ustanovenie prekladá pojmy daňového práva do terminológie konkurzného a re
 Odseky 3 a 4 riešia hraničný okamih vzniku nedoplatku alebo záväzku vo vzťahu k rozhodujúcemu dňu (vyhláseniu konkurzu, začatiu reštrukturalizácie alebo poskytnutiu ochrany pred veriteľmi) — nedoplatok či záväzok vzniknutý presne v tento deň sa pre účely klasifikácie pohľadávky (prihlasovaná verzus pohľadávka proti podstate) považuje za vzniknutý až po tomto dni, čím sa zjednocuje okamih rozhodný pre všetky súvisiace nároky.
 
 Odsek 5 zakotvuje subsidiárnu aplikáciu osobitného predpisu upravujúceho konkurzné konanie po vzniku niektorej z rozhodných skutočností, čo znamená, že samotný daňový poriadok v tejto fáze ustupuje insolvenčnej úprave. Odsek 6 rieši personálne zastúpenie správcu dane (daňového úradu alebo colného úradu) v konkurznom a reštrukturalizačnom konaní — štandardne poverený zamestnanec finančného riaditeľstva, no v konkurze môže namiesto neho konať aj osobitná právnická osoba v 100 % vlastníctve štátu určená ministerstvom na zmluvnom základe s finančným riaditeľstvom, čo umožňuje centralizovaný a odborne špecializovaný výkon tejto agendy.
+
+**Ktorý predpis určuje postup správcu dane.** Podľa bodov 39 a 47 sa pri prihlasovaní daňových pohľadávok po povolení reštrukturalizácie uplatní osobitný režim zákona o konkurze a reštrukturalizácii. Všeobecná úprava rozhodovania podľa § 63 nebránila prihláseniu už vzniknutého a vyčísliteľného úroku z omeškania pred vydaním rozhodnutia o jeho vyrubení.
+
+*NS SR, rozsudok zo dňa 27. 1. 2021, [1Vs/3/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124540), ECLI:SK:NSSR:2021:2018200037.1.*
+
+**Postup správcu dane po vyhlásení konkurzu.** Pri výklade odkazu na konkurznú úpravu Najvyšší súd rozlíšil zastavenie výkonu rozhodnutia podľa § 48 zákona o konkurze a reštrukturalizácii a posúdenie už zriadeného daňového záložného práva. To považoval za samostatné zabezpečovacie právo podľa § 8 uvedeného zákona (bod 37).
+
+*Najvyšší súd SR, uznesenie zo dňa 1. 8. 2018, [7Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136012), ECLI:SK:NSSR:2018:8014200698.1.*
 
 ### § 159
 

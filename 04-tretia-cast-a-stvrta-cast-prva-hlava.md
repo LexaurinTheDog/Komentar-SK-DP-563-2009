@@ -221,6 +221,10 @@ Osobitný dôvod prerušenia predstavuje zhodný návrh účastníkov konania z 
 
 V konaní sa pokračuje buď z úradnej moci, alebo na podnet účastníka, len čo pominú dôvody prerušenia alebo uplynie 30-dňová lehota podľa odseku 2 — o pokračovaní správca dane účastníkov písomne upovedomí (odsek 4). Kľúčovým procesným dôsledkom prerušenia je, že počas neho neplynú žiadne lehoty podľa tohto zákona (odsek 5) — ide teda o všeobecné pozastavenie behu procesných lehôt, ktoré chráni obe strany pred zmeškaním lehôt z dôvodov mimo ich kontroly. Odsek 6 napokon rozširuje celú úpravu aj na konania vedené finančným riaditeľstvom alebo ministerstvom, teda nielen na konania na úrovni správcu dane v užšom zmysle.
 
+**Chýbajúci dátum prerušenia.** Kontrola bola prerušená na účely medzinárodnej výmeny informácií. Najvyšší súd sa stotožnil so záverom, že správca dane druhým rozhodnutím doručeným 24. septembra 2013 odstránil chybu pri prepisovaní, pre ktorú pôvodne chýbal dátum prerušenia. Pri hodnotení námietky vychádzal z obsahu opraveného rozhodnutia (body 26 až 28).
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/91/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=150130), ECLI:SK:NSSR:2017:6014200874.1.*
+
 ### § 62 — Zastavenie daňového konania
 
 > **§ 62**
@@ -290,6 +294,10 @@ Odsek 3 taxatívne vymenúva obligatórne náležitosti rozhodnutia — identifi
 Odseky 6 a 7 riešia dôsledky vadného poučenia o odvolaní. Ak poučenie chýba, je nesprávne (uvádza, že odvolanie nie je prípustné, hoci je), alebo neurčuje lehotu vôbec, predlžuje sa lehota na podanie odvolania na šesť mesiacov od doručenia — táto sankcia chráni daňový subjekt pred stratou opravného prostriedku v dôsledku chyby správcu dane. Naopak, ak rozhodnutie určuje dlhšiu lehotu na odvolanie, než ustanovuje zákon, platí táto pre daňový subjekt výhodnejšia lehota uvedená v rozhodnutí — prejav zásady legitímneho očakávania. Odsek 8 zjednodušuje formálne požiadavky pri rozhodnutiach o opravných prostriedkoch, ktorými sa navrhovateľovi vyhovuje v plnom rozsahu — v takom prípade sa odôvodnenie nevyžaduje, keďže niet čo namietať.
 
 Odseky 9 až 11 definujú kľúčové procesné okamihy životného cyklu rozhodnutia: právoplatnosť nastáva doručením rozhodnutia, proti ktorému už nemožno podať odvolanie; vykonateľnosť nastáva súčasným splnením dvoch podmienok — nemožnosti podať odvolanie (alebo absencie jeho odkladného účinku) a uplynutia lehoty plnenia; a deň vydania rozhodnutia sa viaže buď na úkon smerujúci k doručeniu, alebo — pri nedoručovaných rozhodnutiach — na deň podpisu oprávnenou osobou. Tieto pravidlá majú zásadný význam pre počítanie nadväzujúcich lehôt (napríklad pre výkon rozhodnutia či pre plynutie prekluzívnych lehôt). Napokon odsek 12 upravuje opravu zrejmých nesprávností (chyby v písaní, počítaní, chýbajúce formálne náležitosti) buď na podnet účastníka, alebo z vlastnej iniciatívy vydávajúceho orgánu, s povinnosťou o oprave upovedomiť účastníka konania — ide o jednoduchý mechanizmus nápravy formálnych, nie meritórnych, vád rozhodnutia.
+
+**Účinky rozhodnutia o vyrubení úroku.** Veľký senát v bodoch 41 až 43 oddelil vznik pohľadávky od jej splatnosti. Rozhodnutie o vyrubení potvrdzuje výšku úroku a určuje splatnosť. Aj keď bez vyrubenia dlžník nemá sankcionovateľnú povinnosť úrok zaplatiť, správca dane môže vyčísliteľnú pohľadávku prihlásiť do reštrukturalizácie.
+
+*NS SR, rozsudok zo dňa 27. 1. 2021, [1Vs/3/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124540), ECLI:SK:NSSR:2021:2018200037.1.*
 
 ### § 64 — Nulitné rozhodnutie
 
