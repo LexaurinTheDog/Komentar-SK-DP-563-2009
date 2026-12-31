@@ -168,6 +168,10 @@ Odsek 3 opätovne posúva termín nábehu povinného elektronického doručovani
 
 ---
 
+**Dokončenie konania a hodnotenie skoršieho úkonu.** Pri preskúmaní rozhodnutia o spotrebnej dani súd citoval pravidlo o dokončení už začatého konania podľa daňového poriadku. Oprávnenie colného úradu pristúpiť po márnej výzve na opravu priznania v roku 2011 k určeniu dane podľa pomôcok posúdil podľa § 42 zákona č. 511/1992 Zb.
+
+*NS SR, rozsudok zo dňa 14. 6. 2018, [6Sžf/31/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136881), ECLI:SK:NSSR:2018:6015200558.1.*
+
 ### § 165c — Prechodné ustanovenia k úpravám účinným od 1. januára 2014
 
 > **§ 165c — Prechodné ustanovenia k úpravám účinným od 1. januára 2014**

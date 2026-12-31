@@ -60,6 +60,10 @@ Proti výzve je prípustná námietka s odkladným účinkom — tento účinok 
 
 ---
 
+**Dôkaz o doručení výzvy.** Pri posudzovaní premlčania v incidenčnom spore odkázal odvolací súd na výzvu založenú na č. l. 38 spisu. Za preukázané považoval aj jej doručenie daňovému subjektu, od ktorého odvodil začiatok novej lehoty po skončení príslušného roka (bod 89).
+
+*Krajský súd v Prešove, rozsudok zo dňa 25. 6. 2020, [7CoKR/11/2019](https://obcan.justice.sk/content/public/item/5d9db324-3092-4bd0-98ca-cad1aacabbba), ECLI:SK:KSPO:2020:8118211976.1.*
+
 ### § 81 — Záložné právo
 
 > **§ 81**
@@ -97,6 +101,18 @@ Osobitosťou je možnosť zriadiť záložné právo k pohľadávke daňového d
 Odsek 6 vyžaduje primeranosť medzi hodnotou zálohu a výškou zabezpečovanej pohľadávky — ide o prejav zásady proporcionality, hoci s výnimkou pre prípad, keď dlžník nevlastní majetok primeranej hodnoty (vtedy možno založiť aj predmet vyššej hodnoty, keďže inak by zabezpečenie nebolo možné vôbec). Poradie uspokojenia pri kolízii viacerých záložných práv sa riadi všeobecnými civilnoprávnymi zásadami (poradie zápisu/registrácie), čo zaraďuje daňové záložné právo do štandardného systému vecných práv k cudzej veci, hoci so subsidiárnym použitím Občianskeho zákonníka (odsek 12).
 
 ---
+
+**Postavenie záložného veriteľa v konkurze.** Odvolací súd odlíšil záložné právo zriadené rozhodnutím daňového úradu na zabezpečenie nedoplatkov od exekučného záložného práva. Na prvé z nich nevzťahoval zánik spojený s konkurzom a uznal postavenie postupníka ako záložného veriteľa (bod 90).
+
+*Krajský súd v Prešove, rozsudok zo dňa 25. 6. 2020, [7CoKR/11/2019](https://obcan.justice.sk/content/public/item/5d9db324-3092-4bd0-98ca-cad1aacabbba), ECLI:SK:KSPO:2020:8118211976.1.*
+
+**Samostatný vznik zabezpečenia.** Záložné právo zriadené rozhodnutím správcu dane podľa Najvyššieho súdu nevyžaduje začatie súdnej ani daňovej exekúcie. Pri skúmaní jeho existencie v konkurze mal krajský súd zabezpečiť spisy o zriadení záložného práva aj o samotných nedoplatkoch (body 37, 54 a 58).
+
+*Najvyšší súd SR, uznesenie zo dňa 1. 8. 2018, [7Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136012), ECLI:SK:NSSR:2018:8014200698.1.*
+
+**Rozhodnutie z roku 2012 a zápis do katastra.** Krajský súd v tejto veci spojil vznik záložného práva s právoplatnosťou rozhodnutia správcu dane a zápisu pripísal deklaratórny účinok. Vychádzal z vlastníctva evidovaného v čase rozhodovania správcu dane a z právoplatnosti rozhodnutia pred vyhlásením konkurzu. Zabezpečenie určil pre pohľadávky vymenované vo výroku I (body 29 a 30).
+
+*Krajský súd v Prešove, rozsudok zo dňa 19. 12. 2019, [6S/45/2014](https://obcan.justice.sk/content/public/item/89cc2591-303d-4bb3-90f7-c41b39be0ee5), ECLI:SK:KSPO:2019:8014200698.8.*
 
 ### § 82 — Zmena a zrušenie záložného práva
 
@@ -169,6 +185,10 @@ Odsek 5 rieši špecifickú kolíziu medzi reštrukturalizačným konaním a leh
 
 ---
 
+**Dodatočné vyrubenie po potvrdení plánu.** V bode 47 veľký senát posúdil dôsledky toho, že správca dane neprihlásil vyčísliteľnú pohľadávku na úrokoch z omeškania. Pri spoločnom výklade vtedajšieho ods. 1 písm. g) a § 155 ods. 2 zákona č. 7/2005 Z. z. uzavrel, že po potvrdení plánu už správca dane nemohol tento nárok voči dlžníkovi dodatočne vyrubiť ani vymáhať.
+
+*NS SR, rozsudok zo dňa 27. 1. 2021, [1Vs/3/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124540), ECLI:SK:NSSR:2021:2018200037.1.*
+
 ### § 85 — Premlčanie a zánik práva vymáhať daňový nedoplatok
 
 > **§ 85**
@@ -192,6 +212,10 @@ Naproti tomu prekluzívna dvadsaťročná lehota podľa odseku 4 pôsobí absol�
 Odsek 2 vylučuje plynutie premlčacej lehoty počas prebiehajúceho daňového exekučného konania — logické riešenie, ktoré zabraňuje tomu, aby dlžník profitoval z dĺžky samotného exekučného konania. Procesne je významné, že proti rozhodnutiu o námietke premlčania nie je prípustné odvolanie, hoci podanie samotnej námietky má odkladný účinok na vymáhanie — ide o vyváženie rýchlosti rozhodovania (jednostupňové konanie) a ochrany dlžníka pred pokračovaním vymáhania počas posudzovania námietky.
 
 ---
+
+**Nová lehota na vymáhanie.** Pri pôvodnej šesťročnej lehote vychádzal súd z konca roka vzniku nedoplatku. Preukázané doručenie výzvy podľa § 80 zmenilo rozhodujúci okamih na koniec roka doručenia. Odvolací súd preto potvrdil záver, že uplatnené nároky neboli premlčané (bod 89).
+
+*Krajský súd v Prešove, rozsudok zo dňa 25. 6. 2020, [7CoKR/11/2019](https://obcan.justice.sk/content/public/item/5d9db324-3092-4bd0-98ca-cad1aacabbba), ECLI:SK:KSPO:2020:8118211976.1.*
 
 ### § 86 — Postúpenie daňového nedoplatku
 
@@ -226,6 +250,14 @@ Postúpenie sa realizuje písomnou zmluvou, ktorú uzatvára finančné riadite�
 Odsek 7 vyžaduje, aby postúpenie bolo vždy odplatné (aj keď ide zvyčajne o pohľadávky s nízkou reálnou hodnotou vzhľadom na ich nevymožiteľnosť), pričom odplata plynie do štátneho rozpočtu. Odsek 9 explicitne vylučuje použitie Občianskeho zákonníka na postúpenie — ide o samostatný verejnoprávny inštitút odlišný od civilnoprávnej cesie pohľadávky, čo zdôrazňuje osobitosť celého vymáhacieho procesu voči súkromnoprávnym vzorom.
 
 ---
+
+**Osobitný režim postúpenia.** Okresný súd pri skúmaní popretia pohľadávok vychádzal z osobitnej úpravy postúpenia daňových nedoplatkov v daňovom poriadku. Dôvody popretia založené na použití Občianskeho zákonníka preto neuznal (bod 114).
+
+*Okresný súd Prešov, rozsudok zo dňa 25. 6. 2019, [5Cbi/36/2018](https://obcan.justice.sk/content/public/item/95db57f7-512d-49c6-a9cb-d0519cd71d96), ECLI:SK:OSPO:2019:8118211976.6.*
+
+**Námietka neúčinnosti zmluvy.** Odvolací súd osobitne preskúmal zverejnenie zmluvy č. 2/2016 v registri. Pri posúdení následkov namietaného nedostatku zverejnenia vychádzal z odseku 8, ktorý pri tomto postúpení vylučoval použitie Občianskeho zákonníka vrátane jeho § 47a (bod 88).
+
+*Krajský súd v Prešove, rozsudok zo dňa 25. 6. 2020, [7CoKR/11/2019](https://obcan.justice.sk/content/public/item/5d9db324-3092-4bd0-98ca-cad1aacabbba), ECLI:SK:KSPO:2020:8118211976.1.*
 
 ### § 87 — Započítanie daňového nedoplatku
 

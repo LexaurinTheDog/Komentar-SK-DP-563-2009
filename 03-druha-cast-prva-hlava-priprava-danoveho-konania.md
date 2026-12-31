@@ -311,6 +311,10 @@ Vrátenie zapožičaných dokladov sa spravuje analogickým režimom ako pri mie
 
 Zákon taxatívne vymedzuje štyri spôsoby ukončenia kontroly — doručením protokolu, doručením oznámenia o určovaní dane podľa pomôcok, zánikom nároku na vrátenie nadmerného odpočtu alebo zánikom nároku na vrátenie dane. Celková dĺžka kontroly je limitovaná jedným rokom od začatia, s možnosťou prerušenia analogicky podľa § 61 a s výnimočným predĺžením až o 12 mesiacov pri kontrole transferového oceňovania závislých osôb, kde je preverovanie zvyčajne mimoriadne náročné.
 
+**Časový priebeh kontroly.** Pri námietke neprimeranej dĺžky kontroly súd preveril aj činnosť správcu dane v období namietanej nečinnosti. Zistil preverovanie obchodov u dodávateľa prostredníctvom iného správcu dane a nadväzujúce domáce aj zahraničné dožiadania. Pri zohľadnení prerušenia kontroly nepovažoval jej celkové trvanie v tomto prípade za prekročenie právomoci.
+
+*NS SR, rozsudok zo dňa 24. 1. 2017, [1Sžf/91/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=150130), ECLI:SK:NSSR:2017:6014200874.1.*
+
 ### § 47 — Protokol
 
 > **§ 47**
@@ -388,6 +392,10 @@ Prechod na určovanie podľa pomôcok sa formalizuje oznámením, pričom deň n
 Pomôcky sú definované demonštratívnym výpočtom, ktorý zahŕňa širokú škálu zdrojov nezávislých od súčinnosti daňového subjektu — od verejných registrov cez spisy iných subjektov až po vlastné poznatky správcu dane zo zdaňovania porovnateľných subjektov. Ak subjekt napriek tomu v priebehu tohto postupu doklady predloží, správca dane ich môže využiť ako ďalšiu pomôcku, pričom ich prevzatie a vrátenie sa spravuje rovnakým režimom ako pri daňovej kontrole.
 
 Dôležitou poistkou objektivity je odsek 5 — správca dane musí pri určovaní podľa pomôcok zohľadniť aj okolnosti svedčiace v prospech subjektu, aj keby ich subjekt sám neuplatnil. Tento postup teda nie je čisto represívny, ale má smerovať k čo najreálnejšiemu odhadu daňovej povinnosti.
+
+**Postup začatý za skoršej úpravy.** Súd uviedol aj podmienky podľa § 48, no pri posúdení postupu colného úradu vychádzal výslovne z § 42 zákona č. 511/1992 Zb. Žalobca po výzve podal nulové priznanie a nevyhovel výzve z 11. júla 2011 na opravu nepravdivých údajov. Záver o prípustnosti určenia dane podľa pomôcok preto treba čítať spolu s prechodným ustanovením § 165b ods. 1.
+
+*NS SR, rozsudok zo dňa 14. 6. 2018, [6Sžf/31/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136881), ECLI:SK:NSSR:2018:6015200558.1.*
 
 ### § 49 — Protokol o určení dane podľa pomôcok
 

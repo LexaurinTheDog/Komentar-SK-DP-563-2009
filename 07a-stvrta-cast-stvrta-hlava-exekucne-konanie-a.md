@@ -160,6 +160,10 @@ Odsek 5 zakotvuje jediný opravný prostriedok proti krokom v tomto štádiu kon
 
 Odsek 7 rieši situáciu tzv. dodatočne zisteného majetku — ak pôvodne označený majetok na úhradu nedoplatku nestačí, správca dane môže rozšíriť zákaz nakladania na ďalší zistený majetok formou oznámenia adresovaného osobe, ktorá tento majetok spravuje alebo eviduje (napr. banke), pričom priloží aj rovnopis pôvodného rozhodnutia o začatí konania. Pri bankách sa uplatňuje osobitný elektronický spôsob komunikácie podľa dohody uzavretej podľa § 108 ods. 9, ktorý má pred ostatnými spôsobmi doručenia prednosť. Ak je majetok zaťažený záložným právom v prospech inej osoby, uplatní sa informačná povinnosť voči záložným veriteľom podľa § 88 ods. 12, a novo zaslaná exekučná výzva podlieha rovnakému procesnému režimu (vrátane možnosti odvolania) ako výzva pôvodná.
 
+**Odvolanie proti daňovej exekučnej výzve.** Po výzve na odstránenie nedostatkov správca dane oznámil, že odvolanie považuje za nepodané. Žalobca žiadal aj jeho postúpenie. Krajský súd v bodoch 18 až 21 zaradil preskúmanie predchádzajúceho postupu do prieskumu oznámenia správcu dane.
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
+
 ### § 92 — Daňový exekučný príkaz
 
 > **§ 92**
@@ -260,6 +264,10 @@ Odsek 2 pripúšťa aj čiastočné zastavenie konania, ak sa dôvod zastavenia 
 
 Na rozdiel od predchádzajúcich kľúčových rozhodnutí v tomto konaní (rozhodnutie o začatí konania, exekučný príkaz), proti rozhodnutiu o zastavení (či čiastočnom zastavení) konania je prípustné odvolanie v ôsmich dňoch, avšak bez odkladného účinku — teda podanie odvolania samo osebe nebráni ďalšiemu postupu v konaní až do rozhodnutia o odvolaní.
 
+**Zastavenie exekúcie a žiadaný zákaz.** V bode 19 súd zohľadnil, že správca dane zastavil exekučné konanie podľa odseku 1 písm. g). Banka už účet dlžníka neviedla. Keďže pokračovanie exekúcie sa nepreukázalo, súd v čase rozhodovania nemal čo zakázať.
+
+*Krajský súd v Žiline, uznesenie zo dňa 18. 1. 2023, [14Sa/26/2022](https://obcan.justice.sk/content/public/item/7f30a11a-de7d-479d-b01f-99c947e0c823), ECLI:SK:KSZA:2023:5022200266.1.*
+
 ### § 97 — Doručovanie rozhodnutia
 
 > **§ 97**
@@ -296,6 +304,10 @@ Ustanovenie zjednocuje okruh adresátov doručovania rozhodnutí o odložení ex
 Ustanovenie predstavuje katalóg deviatich spôsobov výkonu daňovej exekúcie, ktoré sú následne podrobne upravené v nasledujúcich dieloch a oddieloch zákona. Katalóg zahŕňa tradičné exekučné spôsoby (zrážky zo mzdy, prikázanie pohľadávky, predaj hnuteľných vecí, cenných papierov, nehnuteľnosti, podniku) aj špecifický donucovací prostriedok — zadržanie vodičského preukazu, ktorý plní skôr psychologicko-nátlakovú než priamo uspokojovaciu funkciu.
 
 Odsek 2 dáva správcovi dane pri voľbe spôsobu exekúcie širokú diskréciu (pokiaľ zákon neustanovuje inak — porov. napr. obmedzenie v § 89 ods. 5) a výslovne pripúšťa súbeh viacerých spôsobov exekúcie voči tomu istému dlžníkovi súčasne, čo zvyšuje efektivitu vymáhania najmä pri vyšších alebo ťažšie vymožiteľných nedoplatkoch.
+
+**Spôsoby výkonu daňovej exekúcie.** Pri posudzovaní následkov konkurzu Najvyšší súd porovnal rozhodnutie o zriadení daňového záložného práva s vtedajším výpočtom spôsobov výkonu daňovej exekúcie. Zriadenie zabezpečenia podľa § 81 medzi tieto spôsoby nezaradil (bod 37).
+
+*Najvyšší súd SR, uznesenie zo dňa 1. 8. 2018, [7Sžk/14/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136012), ECLI:SK:NSSR:2018:8014200698.1.*
 
 ### PRVÝ ODDIEL — Daňová exekúcia zrážkami zo mzdy a z iných príjmov
 
